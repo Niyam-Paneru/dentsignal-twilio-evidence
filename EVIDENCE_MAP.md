@@ -4,7 +4,7 @@ This repository is a **sanitized historical evidence pack**, not a current runti
 
 The `evidence/` directory currently contains exactly the five published artifacts below. The Python files preserve historical control-flow and provider-facing responsibilities, but surrounding private dependency/client wiring and unrelated application code were intentionally removed. A file compiling successfully is therefore **not** evidence that the extract runs end to end by itself.
 
-| Published artifact | What it proves | Boundary / what it does **not** prove |
+| Published artifact | What it shows | Boundary / what it does **not** prove |
 |---|---|---|
 | [`twilio_voice_flow.py`](evidence/twilio_voice_flow.py) | Earlier outbound call creation, TwiML speech collection, status/recording callbacks, answering-machine detection, and call-status lookup. | Does not prove the current provider, current routes/state machine, deployment state, or standalone execution without the omitted application wiring. |
 | [`twilio_number_provisioning.py`](evidence/twilio_number_provisioning.py) | Earlier number discovery, purchase, voice/SMS webhook configuration, webhook repair, and release helpers. | Does not prove any number is currently owned/active, that Twilio is current, or that omitted client/configuration wiring is present here. |
